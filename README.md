@@ -13,17 +13,19 @@ where model quality, system performance, and deployment constraints collide.
 
 ## Open source
 
-Active contributor to ML infrastructure tooling:
+Active contributor to ML infrastructure tooling. 5 merged PRs across 4 repos:
 
 | PR | Repo | Description |
 |----|------|-------------|
+| [#1460](https://github.com/lightseekorg/smg/pull/1460) | lightseekorg/smg | Fix silent drop of `continuous_usage_stats` in `StreamOptions` serde deserialisation (Rust) |
+| [#9550](https://github.com/skypilot-org/skypilot/pull/9550) | skypilot-org/skypilot | Fix RunPod custom image failure — `None` serialised as `"None"` in GraphQL mutation |
+| [#6369](https://github.com/feast-dev/feast/pull/6369) | feast-dev/feast | Fix feature view name conflict check scoped incorrectly across projects |
 | [#6243](https://github.com/feast-dev/feast/pull/6243) | feast-dev/feast | Fix missing `project_id` filter in SnowflakeRegistry UPDATE path |
 | [#6248](https://github.com/feast-dev/feast/pull/6248) | feast-dev/feast | Fix `project_id` scoping in `get_user_metadata` and `delete_project` |
-| [#5596](https://github.com/bentoml/BentoML/pull/5596) | bentoml/BentoML | Fix `containerize` crash with `dockerfile_template` outside CWD |
 
 ## Stack
 
-Python · PyTorch · scikit-learn · MLflow · BentoML · Feast · AWS · Docker · PostgreSQL
+Python · Rust · PyTorch · scikit-learn · MLflow · BentoML · Feast · AWS · Docker · PostgreSQL
 
 ## Contact
 
