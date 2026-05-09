@@ -13,10 +13,11 @@ where model quality, system performance, and deployment constraints collide.
 
 ## Open source
 
-Active contributor to ML infrastructure tooling. 5 merged PRs across 4 repos:
+Active contributor to ML infrastructure tooling. 6 merged PRs across 5 repos:
 
 | PR | Repo | Description |
 |----|------|-------------|
+| [#3927](https://github.com/LearningCircuit/local-deep-research/pull/3927) | LearningCircuit/local-deep-research | Fix missing Llama.cpp provider in settings dropdown — add entry + golden master update |
 | [#1460](https://github.com/lightseekorg/smg/pull/1460) | lightseekorg/smg | Fix silent drop of `continuous_usage_stats` in `StreamOptions` serde deserialisation (Rust) |
 | [#9550](https://github.com/skypilot-org/skypilot/pull/9550) | skypilot-org/skypilot | Fix RunPod custom image failure — `None` serialised as `"None"` in GraphQL mutation |
 | [#6369](https://github.com/feast-dev/feast/pull/6369) | feast-dev/feast | Fix feature view name conflict check scoped incorrectly across projects |
