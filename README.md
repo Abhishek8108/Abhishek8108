@@ -13,10 +13,11 @@ where model quality, system performance, and deployment constraints collide.
 
 ## Open source
 
-Active contributor to ML infrastructure tooling. 6 merged PRs across 5 repos:
+Active contributor to ML infrastructure tooling. 7 merged PRs across 6 repos:
 
 | PR | Repo | Description |
 |----|------|-------------|
+| [#227](https://github.com/NVIDIA/kvpress/pull/227) | NVIDIA/kvpress | Fix silent window eviction — use `scores.max().item() + 1` as sentinel across 4 KV-cache compression presses |
 | [#3927](https://github.com/LearningCircuit/local-deep-research/pull/3927) | LearningCircuit/local-deep-research | Fix missing Llama.cpp provider in settings dropdown — add entry + golden master update |
 | [#1460](https://github.com/lightseekorg/smg/pull/1460) | lightseekorg/smg | Fix silent drop of `continuous_usage_stats` in `StreamOptions` serde deserialisation (Rust) |
 | [#9550](https://github.com/skypilot-org/skypilot/pull/9550) | skypilot-org/skypilot | Fix RunPod custom image failure — `None` serialised as `"None"` in GraphQL mutation |
